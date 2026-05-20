@@ -1,0 +1,19 @@
+{
+  "name": "club-activity-frontend",
+  "version": "1.0.0",
+  "description": "高校社团活动管理系统 - 前端",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "axios": "^0.27.2",
+    "element-ui": "^2.15.9",
+    "vue": "^2.7.14",
+    "vue-router": "^3.5.4"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.8",
+    "vue-template-compiler": "^2.7.14"
+  }
+}
